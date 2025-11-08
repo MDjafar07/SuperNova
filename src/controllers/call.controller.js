@@ -43,7 +43,7 @@ export async function createCallController(req, res) {
       status: twilioCall.status,
       started_at: twilioCall.startTime || new Date(),
       ended_at,
-      recording_url: recording_url || twilioCall.subresourceUris?.recordings || null
+      recording_url: `https://api.twilio.com/recording_url || twilioCall.subresourceUris?.recordings .mp3` || null
     });
 
     res.status(201).json({
